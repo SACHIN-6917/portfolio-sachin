@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sachin Velu — Portfolio</title>
+    <meta name="description" content="Sachin Velu — Full Stack Developer, Graphic Designer & Founder. Building digital ecosystems with design." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ─── LOADER ─── -->
+    <div id="loader">
+        <div class="ld-inner">
+            <span class="ld-num" id="ld-num">0</span><span class="ld-pct">%</span>
+            <div class="ld-bar"><div id="ld-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ─── CURSOR ─── -->
+    <div id="c-dot"></div>
+    <div id="c-ring"></div>
+
+    <!-- ═══════════════════════════════════════════
+         HEADER
+    ═══════════════════════════════════════════ -->
+    <header id="hdr">
+        <div class="hdr-in">
+            <a href="#hero" class="logo" data-s>SACHIN<span>.</span>V</a>
+            <nav class="nav" id="nav">
+                <a href="#hero"     class="nl" data-s>Home</a>
+                <a href="#about"    class="nl" data-s>About</a>
+                <a href="#vision"   class="nl" data-s>Vision</a>
+                <a href="#journey"  class="nl" data-s>Journey</a>
+                <a href="#skills"   class="nl" data-s>Skills</a>
+                <a href="#projects" class="nl" data-s>Projects</a>
+                <a href="#contact"  class="nl nl-cta" data-s>Contact</a>
+            </nav>
+            <button class="ham" id="ham" aria-label="Menu">
+                <span></span><span></span>
+            </button>
+        </div>
+        <div class="mob-nav" id="mob-nav">
+            <a href="#hero"     class="mnl" data-s>Home</a>
+            <a href="#about"    class="mnl" data-s>About</a>
+            <a href="#vision"   class="mnl" data-s>Vision</a>
+            <a href="#journey"  class="mnl" data-s>Journey</a>
+            <a href="#skills"   class="mnl" data-s>Skills</a>
+            <a href="#projects" class="mnl" data-s>Projects</a>
+            <a href="#contact"  class="mnl" data-s>Contact</a>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section id="hero">
+
+        <!-- Badge -->
+        <div class="hero-badge" id="hbadge">
+            <span class="hb-dot"></span>CURATED FOR EXCELLENCE
+        </div>
+
+        <!-- Main heading -->
+        <div class="hero-title-wrap">
+            <h1 class="hero-h1" id="hero-h1">PORTFOLIO</h1>
+        </div>
+
+        <!-- Sub -->
+        <p class="hero-sub" id="hero-sub">Building Digital Ecosystems with Design</p>
+
+        <!-- Tags -->
+        <div class="hero-tags" id="hero-tags">
+            <span>Founder &amp; CEO</span><span class="sep">·</span>
+            <span>Co-Founder</span><span class="sep">·</span>
+            <span>Web Developer</span><span class="sep">·</span>
+            <span>UI Designer</span><span class="sep">·</span>
+            <span>Graphic Designer</span>
+        </div>
+
+        <!-- Personal line -->
+        <p class="hero-personal" id="hero-personal">
+            I'm Sachin — and yes, keep scrolling to see what I've built.
+        </p>
+
+        <!-- CTA -->
+        <div class="hero-cta" id="hero-cta">
+            <a href="#projects" class="btn-primary" data-s>
+                EXPLORE PROJECTS
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#about" class="btn-ghost" data-s>About Me</a>
+        </div>
+
+        <!-- Graffico-style rotating scroll indicator -->
+        <div class="scroll-cta" id="scroll-cta">
+            <div class="scroll-ring">
+                <svg class="scroll-svg" viewBox="0 0 100 100">
+                    <defs>
+                        <path id="circle-path" d="M 50,50 m -35,0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"/>
+                    </defs>
+                    <text font-size="11.5" fill="currentColor" font-family="Space Grotesk" letter-spacing="6">
+                        <textPath href="#circle-path">SCROLL · SCROLL · SCROLL ·</textPath>
+                    </text>
+                </svg>
+                <svg class="scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT
+    ═══════════════════════════════════════════ -->
+    <section id="about" class="sec">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">02</span><span class="s-txt">About</span>
+            </div>
+
+            <div class="about-grid">
+                <!-- Image -->
+                <div class="about-img-wrap r" style="--d:.05s">
+                    <div class="about-img-box">
+                        <img src="Sachin photo.png" alt="Sachin Velu — Founder &amp; CEO" loading="lazy" />
+                        <div class="img-caption">SACHIN VELU</div>
+                    </div>
+                    <div class="float-pill">
+                        <span>🚀</span>
+                        <div><p class="fp-t">Open to Work</p><p class="fp-s">Freelance &amp; Full-time</p></div>
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="about-body-wrap">
+                    <h2 class="s-h2 serif-h r" style="--d:.05s">Who's Behind This?</h2>
+                    <p class="body-text r" style="--d:.12s">
+                        I'm <strong>Sachin Velu</strong> — Founder &amp; CEO of <strong>Dudu IV Hub</strong> and
+                        Co-Founder of <strong>Metro Chemicals</strong>. Currently pursuing B.E in Computer
+                        Science Engineering (CGPA <strong>8.35</strong>), I bridge the gap between code
+                        and aesthetic design.
+                    </p>
+                    <p class="body-text r" style="--d:.18s">
+                        I don't just build websites — I build <strong>digital ecosystems</strong> that leave lasting impressions.
+                    </p>
+
+                    <!-- Stats bento -->
+                    <div class="bento r" style="--d:.2s">
+                        <div class="bc hi">
+                            <span class="bc-n">8.35</span>
+                            <span class="bc-l">CGPA</span>
+                        </div>
+                        <div class="bc">
+                            <span class="bc-n">5+</span>
+                            <span class="bc-l">Projects</span>
+                        </div>
+                        <div class="bc">
+                            <span class="bc-n">2+</span>
+                            <span class="bc-l">Companies</span>
+                        </div>
+                        <div class="bc wide">
+                            <span class="bc-l">🎓 &nbsp;B.E — Computer Science Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         VISION
+    ═══════════════════════════════════════════ -->
+    <section id="vision" class="sec sec-dark">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">03</span><span class="s-txt">Vision</span>
+            </div>
+            <h2 class="s-h2 serif-h r"># What Drives Me</h2>
+
+            <div class="vision-grid">
+                <div class="vision-quote r" style="--d:.08s">
+                    <span class="qm">“</span>
+                    <p class="q-text">To <strong>build, scale, and lead</strong> — by blending technology with design to create world-class digital experiences that don't just look good, but <strong>drive real business value</strong>.</p>
+                    <p class="q-text">Whether it's clean code, intuitive UI, or captivating visuals, I believe in <strong>building things that matter</strong> — products that solve problems, brands that leave a legacy, and ventures that make an impact.</p>
+                    <p class="q-text"><strong>Engineering vision into reality.</strong> One line of code. One pixel. <strong>One business at a time.</strong></p>
+                    <p class="q-attr">— Sachin Velu, Founder &amp; Entrepreneur</p>
+                </div>
+
+                <div class="vision-cards r" style="--d:.16s">
+                    <!-- Badges -->
+                    <div class="vc-card sticky-badge">
+                        <span class="vc-icon">🚀</span>
+                        <p><strong>Founder's Mindset</strong> · Building for scale · 2026</p>
+                    </div>
+                    <!-- Mini Stats -->
+                    <div class="vc-card stats-box">
+                        <span class="vc-icon">📈</span>
+                        <div class="mini-stats">
+                            <p><strong>2+</strong> Ventures</p>
+                            <p><strong>7+</strong> Projects</p>
+                            <p><strong>1</strong> Mission: Build Something That Matters</p>
+                        </div>
+                    </div>
+                    <!-- Legacy Card -->
+                    <div class="vc-card">
+                        <span class="vc-icon">🌍</span>
+                        <h4>Global Mindset</h4>
+                        <p>Products that transcend borders — merging tech and design into one coherent global vision.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tamil r" style="--d:.22s">
+                <p class="tamil-q">"என்னவாக நீ ஆக நினைக்கிறாயோ, அதுவாகவே ஆகுவாய்."</p>
+                <p class="tamil-t">— Become what you believe you can be.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         JOURNEY
+    ═══════════════════════════════════════════ -->
+    <section id="journey" class="sec">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">04</span><span class="s-txt">Journey</span>
+            </div>
+            <h2 class="s-h2 serif-h r"># My Journey So Far</h2>
+            <p class="body-text r" style="--d:.05s">Building businesses, writing code, and exploring the world — one step at a time.</p>
+
+            <div class="journey-wrap">
+                <div class="journey-line"></div>
+                
+                <!-- 2005 -->
+                <div class="j-item" style="--d:.1s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">2005</div>
+                    <div class="j-icon float">🎂</div>
+                    <div class="j-msg">
+                        <h4>Born</h4>
+                        <p>September 5 — The journey begins with a spark.</p>
+                    </div>
+                </div>
+
+                <!-- 2012-2020 -->
+                <div class="j-item" style="--d:.15s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">2012–2020</div>
+                    <div class="j-icons flex">
+                        <div class="j-icon float">🏏</div>
+                        <div class="j-icon float" style="animation-delay:.5s">🎨</div>
+                        <div class="j-icon float" style="animation-delay:1s">✏️</div>
+                    </div>
+                    <div class="j-msg">
+                        <h4>Early Passions</h4>
+                        <p>Cricket, Resin Arts, and Sketching. Finding joy in creativity and performance.</p>
+                    </div>
+                </div>
+
+                <!-- 2023 -->
+                <div class="j-item highlighted" style="--d:.2s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">2023</div>
+                    <div class="j-icon float">🏭</div>
+                    <div class="j-msg">
+                        <h4>Metro Chemicals (Co-Founder)</h4>
+                        <p>Entered the industrial space with MSand &amp; PSand Washing Chemicals. Real-world business management from day one.</p>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div class="j-item" style="--d:.25s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">2024</div>
+                    <div class="j-icons flex">
+                        <div class="j-icon float">🖌️</div>
+                        <div class="j-icon float" style="animation-delay:.3s">🎨</div>
+                    </div>
+                    <div class="j-msg">
+                        <h4>Visual Mastery</h4>
+                        <p>Mastering Canva and Photoshop. Diving deep into the world of digital aesthetics.</p>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div class="j-item highlighted" style="--d:.3s">
+                    <div class="j-dot"></div>
+                    <div class="j-year pulse">2025</div>
+                    <div class="j-icons flex">
+                        <div class="j-icon float">🚀</div>
+                        <div class="j-icon float" style="animation-delay:.4s">🎯</div>
+                        <div class="j-icon float" style="animation-delay:.8s">💻</div>
+                    </div>
+                    <div class="j-msg">
+                        <h4>Dudu IV Hub (Founder &amp; CEO)</h4>
+                        <p>Launching my venture, mastering UI/UX (Figma), and becoming a Full Stack Developer.</p>
+                    </div>
+                </div>
+
+                <!-- 2026 -->
+                <div class="j-item" style="--d:.35s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">2026</div>
+                    <div class="j-icons flex wrap">
+                        <div class="j-icon float">✨</div>
+                        <div class="j-icon float" style="animation-delay:.2s">🏭</div>
+                        <div class="j-icon float" style="animation-delay:.4s">✈️</div>
+                        <div class="j-icon float" style="animation-delay:.6s">🍕</div>
+                        <div class="j-icon float" style="animation-delay:.8s">🏨</div>
+                    </div>
+                    <div class="j-msg">
+                        <h4>Exposure &amp; Experience</h4>
+                        <p>Affinity Suite, Industrial Visits across top companies, and exploring the world through travel and food.</p>
+                    </div>
+                </div>
+
+                <!-- FUTURE -->
+                <div class="j-item future" style="--d:.4s">
+                    <div class="j-dot"></div>
+                    <div class="j-year">FUTURE</div>
+                    <div class="j-icons flex">
+                        <div class="j-icon float">🤖</div>
+                        <div class="j-icon float" style="animation-delay:.3s">🧠</div>
+                        <div class="j-icon float" style="animation-delay:.6s">💬</div>
+                    </div>
+                    <div class="j-msg">
+                        <h4>Intelligence &amp; Automation</h4>
+                        <p>Notion, AI/ML, and Prompt Engineering. Building the future with intelligent systems.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ventures Section -->
+            <div class="ventures-grid r" style="--d:.45s">
+                <div class="v-card">
+                    <span class="v-icon">🏭</span>
+                    <div class="v-info">
+                        <h3>Metro Chemicals</h3>
+                        <span class="v-tag">2023 — Co-Founder</span>
+                        <p>Specializing in MSand &amp; PSand Washing Chemicals. Industrial-scale solutions.</p>
+                    </div>
+                </div>
+                <div class="v-card highlight">
+                    <span class="v-icon">🚀</span>
+                    <div class="v-info">
+                        <h3>Dudu IV Hub</h3>
+                        <span class="v-tag">2025 — Founder &amp; CEO</span>
+                        <p>Building digital solutions and educational ecosystems for the next generation.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interests Badges -->
+            <div class="interests-wrap r" style="--d:.5s">
+                <span class="interest-badge">✈️ Travel</span>
+                <span class="interest-badge">🍕 Food</span>
+                <span class="interest-badge">🏨 Hotels</span>
+                <span class="interest-tagline">"Exploring cultures, one city at a time"</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SKILLS
+    ═══════════════════════════════════════════ -->
+    <section id="skills" class="sec">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">04</span><span class="s-txt">Skills</span>
+            </div>
+            <h2 class="s-h2 serif-h r">Tools I Speak Fluently</h2>
+
+            <div class="skills-cols skills-3">
+                <!-- Dev -->
+                <div class="skills-col r" style="--d:.05s">
+                    <p class="col-cap">💻 DEVELOPMENT</p>
+                    <div class="sk" data-p="90"><div class="sk-lbl"><span>HTML &amp; CSS</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="85"><div class="sk-lbl"><span>JavaScript</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="78"><div class="sk-lbl"><span>React &amp; Node.js</span><span class="sk-pct">78%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="74"><div class="sk-lbl"><span>Responsive Design</span><span class="sk-pct">74%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                </div>
+
+                <!-- Design -->
+                <div class="skills-col r" style="--d:.12s">
+                    <p class="col-cap">🎨 DESIGN</p>
+                    <div class="sk" data-p="93"><div class="sk-lbl"><span>UI / UX Design</span><span class="sk-pct">93%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="90"><div class="sk-lbl"><span>Graphic Design</span><span class="sk-pct">90%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="88"><div class="sk-lbl"><span>Figma</span><span class="sk-pct">88%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="80"><div class="sk-lbl"><span>Adobe Suite</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                </div>
+
+                <!-- Leadership -->
+                <div class="skills-col r" style="--d:.19s">
+                    <p class="col-cap">🚀 LEADERSHIP</p>
+                    <div class="sk" data-p="95"><div class="sk-lbl"><span>Founder &amp; CEO</span><span class="sk-pct">Dudu IV Hub</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="90"><div class="sk-lbl"><span>Co-Founder</span><span class="sk-pct">Metro Chemicals</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="85"><div class="sk-lbl"><span>Project Management</span><span class="sk-pct">85%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                    <div class="sk" data-p="80"><div class="sk-lbl"><span>Team Collaboration</span><span class="sk-pct">80%</span></div><div class="sk-track"><div class="sk-bar"></div></div></div>
+                </div>
+            </div>
+
+            <!-- Tech Pills -->
+            <div class="pills r" style="--d:.22s">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span>
+                <span>Django</span><span>React</span><span>Figma</span><span>Git</span>
+                <span>Photoshop</span><span>GSAP</span><span>Tailwind</span><span>Node.js</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         TESTIMONIAL
+    ═══════════════════════════════════════════ -->
+    <section class="sec testi-sec">
+        <div class="sec-in">
+            <div class="testi-card r">
+                <span class="testi-qm">"</span>
+                <p class="testi-q">Sachin's ability to balance business acumen with technical expertise and a keen eye for design is truly his superpower. He delivered a platform that not only met but exceeded all our expectations, setting a new standard for our operations.</p>
+                <div class="testi-auth">
+                    <span class="testi-dash">—</span>
+                    <span><strong>Ravi Kumar</strong>, Lead Developer · Dudu IV Hub</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════ -->
+    <section id="projects" class="sec sec-dark">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">05</span><span class="s-txt">Projects</span>
+            </div>
+            <h2 class="s-h2 serif-h r">Work I've Built</h2>
+
+            <div class="proj-list grid-proj">
+
+                <!-- 01: Dudu IV Hub (Flagship) -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=800&q=80" class="pc-img" alt="Dudu IV Hub 1">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" class="pc-img" alt="Dudu IV Hub 2">
+                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80" class="pc-img" alt="Dudu IV Hub 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">Dudu IV Hub</h3>
+                            <span class="status-badge dev">🚧 IN DEVELOPMENT</span>
+                        </div>
+                        <p class="proj-desc">Full-stack platform for my startup. Features user auth, dynamic dashboards, and education ecosystems.</p>
+                        <div class="proj-pills">
+                            <span>Python</span><span>Django</span><span>Full Stack</span><span>Startup</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">Launching Soon</a>
+                            <a href="#" class="pl-btn git">GitHub Repo</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02: Eduverser -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80" class="pc-img" alt="Eduverser 1">
+                            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&q=80" class="pc-img" alt="Eduverser 2">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80" class="pc-img" alt="Eduverser 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">Eduverse</h3>
+                            <span class="status-badge">✅ MENTORSHIP</span>
+                        </div>
+                        <p class="proj-desc">Platform built for a 9th-grade student founder to launch her initiative. Direct impact through tech.</p>
+                        <div class="proj-pills">
+                            <span>React</span><span>Mentorship</span><span>UI/UX</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">Live Site</a>
+                            <a href="#" class="pl-btn git">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 03: Portfolio Genie -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" class="pc-img" alt="Portfolio Genie 1">
+                            <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=800&q=80" class="pc-img" alt="Portfolio Genie 2">
+                            <img src="https://images.unsplash.com/photo-1551288049-bbbda536339a?w=800&q=80" class="pc-img" alt="Portfolio Genie 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">Portfolio Genie</h3>
+                            <span class="status-badge">✨ AI CONCEPT</span>
+                        </div>
+                        <p class="proj-desc">2nd-year mini project: AI-inspired portfolio generator concept using native JS and modern UI patterns.</p>
+                        <div class="proj-pills">
+                            <span>JavaScript</span><span>AI Concept</span><span>Mini Project</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">Live Demo</a>
+                            <a href="#" class="pl-btn git">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 04: YOYO -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?w=800&q=80" class="pc-img" alt="YOYO 1">
+                            <img src="https://images.unsplash.com/photo-1454165833767-1306d1949537?w=800&q=80" class="pc-img" alt="YOYO 2">
+                            <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80" class="pc-img" alt="YOYO 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">YOYO - First Web</h3>
+                            <span class="status-badge">🛠️ 1ST STEPS</span>
+                        </div>
+                        <p class="proj-desc">My very first login interface and choice-based tool. The humble beginning of my engineering path.</p>
+                        <div class="proj-pills">
+                            <span>HTML</span><span>CSS</span><span>First Project</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">View Work</a>
+                            <a href="#" class="pl-btn git">Source</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 05: APEC Project -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=800&q=80" class="pc-img" alt="APEC 1">
+                            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80" class="pc-img" alt="APEC 2">
+                            <img src="https://images.unsplash.com/photo-1510915228340-29c85a43dcfe?w=800&q=80" class="pc-img" alt="APEC 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">APEC Industrial</h3>
+                            <span class="status-badge">🏭 INDUSTRY</span>
+                        </div>
+                        <p class="proj-desc">Industrial-focused web application designed for apec processes and monitoring workflows.</p>
+                        <div class="proj-pills">
+                            <span>Research</span><span>Business</span><span>UI/UX</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">Live Demo</a>
+                            <a href="#" class="pl-btn git">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 06: Scify -->
+                <article class="proj">
+                    <div class="proj-img-wrap">
+                        <div class="proj-carousel">
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=800&q=80" class="pc-img" alt="Scify 1">
+                            <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?w=800&q=80" class="pc-img" alt="Scify 2">
+                            <img src="https://images.unsplash.com/photo-1537432376769-00f5c2f008d3?w=800&q=80" class="pc-img" alt="Scify 3">
+                        </div>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-top">
+                            <h3 class="proj-title">Scify Hub</h3>
+                            <span class="status-badge">🧪 RESEARCH</span>
+                        </div>
+                        <p class="proj-desc">Scientific data visualization and research platform concept built for modern data analysis.</p>
+                        <div class="proj-pills">
+                            <span>Data</span><span>Science</span><span>React</span>
+                        </div>
+                        <div class="proj-links">
+                            <a href="#" class="pl-btn live">Live Demo</a>
+                            <a href="#" class="pl-btn git">GitHub</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT
+    ═══════════════════════════════════════════ -->
+    <section id="contact" class="sec">
+        <div class="sec-in">
+            <div class="s-label r">
+                <span class="s-num">06</span><span class="s-txt">Contact</span>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-left">
+                    <h2 class="s-h2 serif-h r">Let's Connect.</h2>
+                    <p class="body-text r" style="--d:.08s">
+                        Open to freelance projects, startup partnerships, and full-time opportunities. Let's build something world-class together.
+                    </p>
+                    <div class="c-links r" style="--d:.15s">
+                        <a href="mailto:sachinvelu6925@gmail.com" class="c-link">
+                            <span class="cl-ico">✉</span>
+                            <span>sachinvelu6925@gmail.com</span>
+                            <span class="cl-arr">→</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sachin-v-574591326/" target="_blank" rel="noopener" class="c-link">
+                            <span class="cl-ico">in</span>
+                            <span>LinkedIn Profile</span>
+                            <span class="cl-arr">→</span>
+                        </a>
+                        <a href="https://github.com/SACHIN-6917" target="_blank" rel="noopener" class="c-link">
+                            <span class="cl-ico">gh</span>
+                            <span>GitHub Profile</span>
+                            <span class="cl-arr">→</span>
+                        </a>
+                    </div>
+                </div>
+
+                <form id="cf" class="c-form r" style="--d:.05s" novalidate>
+                    <div class="fg"><label for="fn">YOUR NAME</label><input id="fn" type="text" placeholder="John Doe" required /></div>
+                    <div class="fg"><label for="fe">EMAIL</label><input id="fe" type="email" placeholder="john@example.com" required /></div>
+                    <div class="fg"><label for="fm">MESSAGE</label><textarea id="fm" rows="4" placeholder="What would you like to build?" required></textarea></div>
+                    <button type="submit" class="btn-primary btn-full">
+                        <span>SEND MESSAGE</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2L15 22 11 13 2 9l20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="foot-in">
+            <span class="f-copy">© 2026 SACHIN VELU — BUILDING DIGITAL ECOSYSTEMS WITH DESIGN</span>
+            <div class="f-links">
+                <a href="https://github.com/SACHIN-6917" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/sachin-v-574591326/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <button id="top-btn" aria-label="Back to top">↑</button>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
